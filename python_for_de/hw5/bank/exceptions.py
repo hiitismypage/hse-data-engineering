@@ -1,0 +1,6 @@
+# сумма операции должна быть полож
+class InvalidAmountError(ValueError): ...
+
+
+# несоответствие имени владельца
+class InvalidOwnerNameError(ValueError): ...
