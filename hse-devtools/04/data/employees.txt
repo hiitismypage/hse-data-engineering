@@ -1,0 +1,7 @@
+ivan IT 120000
+anna HR 85000
+petr IT 98000
+maria Sales 110000
+oleg IT 150000
+nina Sales 72000
+sergey HR 91000

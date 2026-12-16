@@ -1,0 +1,8 @@
+2026-11-11 09:00:01 INFO  Application started
+2026-11-11 09:00:02 DEBUG Loading config
+2026-11-11 09:01:10 WARN  Slow query: 1200 ms
+2026-11-11 09:01:15 ERROR DatabaseError: connection reset
+2026-11-11 09:03:05 ERROR TimeoutError: payment service did not respond
+2026-11-11 09:04:12 WARN  Disk usage 85%
+2026-11-11 09:05:01 ERROR DatabaseError: deadlock detected
+2026-11-11 09:10:00 INFO  Application stopped

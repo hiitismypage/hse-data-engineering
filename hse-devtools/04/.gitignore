@@ -1,0 +1,10 @@
+data/output.txt
+data/errors.log
+data/stdout.txt
+data/stderr.txt
+data/all.txt
+data/files.txt
+data/events.log
+data/top_ip.txt
+data/script.log
+data/reports/
