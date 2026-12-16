@@ -1,0 +1,8 @@
+customer_id,name,email,country,phone
+C001,Ivan Petrov, Ivan.Petrov@Mail.RU ,russia,+79001112233
+C002,Anna  Smirnova,anna@example.com,RU,N/A
+C003,Petr Ivanov,PETR@EXAMPLE.COM,Russia,null
+C004,Maria Lee,maria@example.com,kz,+77001234567
+C005,Oleg Kim,,Kazakhstan,NA
+C006,Nina Popova,nina@example.com, russia ,
+C001,Ivan Petrov,ivan.petrov@mail.ru,Russia,+79001112233
