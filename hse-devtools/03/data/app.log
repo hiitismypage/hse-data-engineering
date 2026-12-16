@@ -1,0 +1,22 @@
+2026-10-06 09:00:01 INFO  Application started
+2026-10-06 09:00:02 DEBUG Loading config from config.conf
+2026-10-06 09:00:03 INFO  Connected to database
+2026-10-06 09:01:10 WARN  Slow query: 1200 ms
+2026-10-06 09:01:15 ERROR DatabaseError: connection reset
+2026-10-06 09:02:00 DEBUG Cache warmed up
+2026-10-06 09:02:30 INFO  User ivan logged in
+2026-10-06 09:03:05 ERROR TimeoutError: payment service did not respond
+2026-10-06 09:03:06 INFO  Retry payment request
+2026-10-06 09:03:40 Error ValidationError: empty email
+2026-10-06 09:04:00 DEBUG Request id=42 finished
+2026-10-06 09:04:12 WARN  Disk usage 85%
+2026-10-06 09:05:01 ERROR DatabaseError: deadlock detected
+2026-10-06 09:05:30 INFO  error_code=0 health check ok
+2026-10-06 09:06:00 INFO  3 errors fixed by retry
+2026-10-06 09:06:45 error TimeoutError: cache did not respond
+2026-10-06 09:07:10 DEBUG GC pause 15 ms
+2026-10-06 09:07:20 ERROR DatabaseError: connection reset
+2026-10-06 09:08:00 INFO  User anna logged in
+2026-10-06 09:08:30 WARN  Retry limit reached
+2026-10-06 09:09:00 ERROR ValidationError: wrong amount
+2026-10-06 09:10:00 INFO  Application stopped

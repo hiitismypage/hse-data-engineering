@@ -1,0 +1,3 @@
+Linux is a family of open source operating systems.
+Most servers in data centers run Linux.
+The shell lets you combine small tools into pipelines.
