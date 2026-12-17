@@ -1,0 +1,7 @@
+pyspark==4.0.5
+pydantic==2.14.4
+boto3==1.45.1
+prefect==3.9.8
+jupyterlab==4.7.0
+ipykernel==7.4.0
+nbconvert==7.18.0
